@@ -9,7 +9,7 @@
 body { font-family: -apple-system, "Segoe UI", sans-serif; background: #F2F2F7; min-height: 100vh; padding: 2rem 1rem; display: flex; justify-content: center; }
 .app { width: 100%; max-width: 540px; }
 .header { display: flex; align-items: center; gap: 12px; margin-bottom: 1.75rem; }
-.app-icon { width: 44px; height: 44px; border-radius: 11px; background: #007AFF; display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; }
+.app-icon { width: 44px; height: 44px; border-radius: 11px; background: #FF9500; display: flex; align-items: center; justify-content: center; font-size: 24px; flex-shrink: 0; }
 .app-name { font-size: 22px; font-weight: 600; color: #1C1C1E; }
 .app-desc { font-size: 13px; color: #8E8E93; margin-top: 2px; }
 .sec-label { font-size: 11px; font-weight: 600; color: #8E8E93; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; padding-left: 4px; }
@@ -24,45 +24,40 @@ body { font-family: -apple-system, "Segoe UI", sans-serif; background: #F2F2F7; 
 .row-input:focus { background: #FAFAFA; }
 .dt-wrap { display: flex; align-items: center; gap: 8px; padding: 10px 14px; flex: 1; flex-wrap: wrap; }
 .dt-input { padding: 6px 10px; border: 0.5px solid #D1D1D6; border-radius: 8px; font-size: 14px; font-family: inherit; color: #1C1C1E; background: #F2F2F7; outline: none; }
-.dt-input:focus { border-color: #007AFF; }
+.dt-input:focus { border-color: #FF9500; }
 .btn-row { display: flex; gap: 8px; margin-bottom: 20px; }
-.btn-add { flex: 1; padding: 13px; background: #007AFF; color: white; border: none; border-radius: 12px; font-size: 15px; font-weight: 500; cursor: pointer; font-family: inherit; }
+.btn-add { flex: 1; padding: 13px; background: #FF9500; color: white; border: none; border-radius: 12px; font-size: 15px; font-weight: 500; cursor: pointer; font-family: inherit; }
 .btn-add:active { opacity: 0.7; }
 .btn-clear { padding: 13px 16px; background: white; color: #8E8E93; border: 0.5px solid #D1D1D6; border-radius: 12px; font-size: 14px; cursor: pointer; font-family: inherit; }
 .queue-card { background: white; border-radius: 13px; overflow: hidden; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); min-height: 54px; }
 .queue-empty { padding: 20px; text-align: center; color: #C7C7CC; font-size: 14px; }
 .queue-item { display: flex; align-items: flex-start; gap: 10px; padding: 12px 16px; border-bottom: 0.5px solid #E5E5EA; }
 .queue-item:last-child { border-bottom: none; }
-.q-dot { width: 9px; height: 9px; border-radius: 50%; background: #007AFF; margin-top: 5px; flex-shrink: 0; }
+.q-dot { width: 9px; height: 9px; border-radius: 50%; background: #FF9500; margin-top: 5px; flex-shrink: 0; }
 .q-body { flex: 1; }
 .q-title { font-size: 14px; font-weight: 500; color: #1C1C1E; margin-bottom: 2px; }
 .q-meta { font-size: 12px; color: #8E8E93; }
 .q-del { background: none; border: none; cursor: pointer; color: #C7C7CC; font-size: 18px; padding: 0 2px; }
-.q-del:hover { color: #FF3B30; }
-.btn-send { width: 100%; padding: 14px; background: #34C759; color: white; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; font-family: inherit; margin-bottom: 8px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.btn-send { width: 100%; padding: 14px; background: #34C759; color: white; border: none; border-radius: 12px; font-size: 16px; font-weight: 600; cursor: pointer; font-family: inherit; margin-bottom: 8px; }
 .btn-send:disabled { opacity: 0.35; cursor: default; }
-.btn-send:not(:disabled):active { opacity: 0.8; }
-.count-badge { background: white; color: #34C759; font-size: 13px; font-weight: 700; border-radius: 10px; padding: 1px 8px; }
-.hint { font-size: 12px; color: #8E8E93; text-align: center; margin-bottom: 20px; line-height: 1.5; }
-.iphone-result { display: none; background: white; border-radius: 13px; padding: 16px; margin-bottom: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); }
-.result-title { font-size: 13px; font-weight: 600; color: #1C1C1E; margin-bottom: 12px; }
-.result-item { background: #F2F2F7; border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
-.result-item:last-child { margin-bottom: 0; }
-.result-name { font-size: 14px; font-weight: 500; color: #1C1C1E; margin-bottom: 6px; }
-.btn-trigger { display: block; width: 100%; padding: 11px; background: #007AFF; color: white; border: none; border-radius: 9px; font-size: 14px; font-weight: 500; cursor: pointer; font-family: inherit; text-decoration: none; text-align: center; }
-.btn-trigger:active { opacity: 0.75; }
-.windows-hint { display: none; background: #EFF6FF; border: 0.5px solid #BFDBFE; border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; font-size: 13px; color: #1E40AF; line-height: 1.6; }
-.windows-hint b { color: #1E3A8A; }
+.count-badge { background: white; color: #34C759; font-size: 13px; font-weight: 700; border-radius: 10px; padding: 1px 8px; margin-left: 6px; }
+.result-area { display: none; }
+.result-item { background: white; border-radius: 12px; padding: 14px 16px; margin-bottom: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.07); display: flex; align-items: center; gap: 12px; }
+.result-info { flex: 1; }
+.result-name { font-size: 14px; font-weight: 500; color: #1C1C1E; margin-bottom: 2px; }
+.result-sub { font-size: 12px; color: #8E8E93; }
+.btn-dl { padding: 9px 16px; background: #007AFF; color: white; border: none; border-radius: 9px; font-size: 13px; font-weight: 500; cursor: pointer; font-family: inherit; text-decoration: none; white-space: nowrap; display: inline-block; }
+.btn-dl.done { background: #34C759; }
 .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); background: #1C1C1E; color: white; padding: 10px 20px; border-radius: 20px; font-size: 14px; display: none; z-index: 999; }
 </style>
 </head>
 <body>
 <div class="app">
   <div class="header">
-    <div class="app-icon">🔔</div>
+    <div class="app-icon">📅</div>
     <div>
       <div class="app-name">Notice</div>
-      <div class="app-desc" id="main-desc">載入中…</div>
+      <div class="app-desc">填好 → 下載 .ics → 自動加入行事曆</div>
     </div>
   </div>
   <div class="sec-label">填寫事件</div>
@@ -95,63 +90,103 @@ body { font-family: -apple-system, "Segoe UI", sans-serif; background: #F2F2F7; 
     <button class="btn-add" onclick="addToQueue()">＋ 加入清單</button>
     <button class="btn-clear" onclick="clearForm()">清除</button>
   </div>
-  <div class="sec-label">待推送清單</div>
+  <div class="sec-label">待加入清單</div>
   <div class="queue-card" id="queue-card">
     <div class="queue-empty">尚無項目</div>
   </div>
-  <button class="btn-send" id="send-btn" onclick="handleSend()" disabled>
-    📲 推送到提醒事項
+  <button class="btn-send" id="send-btn" onclick="generateICS()" disabled>
+    📅 產生行事曆檔案
     <span class="count-badge" id="count-badge" style="display:none">0</span>
   </button>
-  <div class="hint" id="hint-text"></div>
-  <div class="iphone-result" id="iphone-result">
-    <div class="result-title">點下方按鈕，逐一加入提醒事項 ↓</div>
-    <div id="trigger-list"></div>
-  </div>
-  <div class="windows-hint" id="windows-hint">
-    <b>在 Windows 上填好了？</b><br>
-    用 iPhone Safari 打開同一個網址，再點「推送到提醒事項」即可直接加入。
-  </div>
+  <div class="result-area" id="result-area"></div>
 </div>
 <div class="toast" id="toast"></div>
 <script>
-  let queue = [];
-  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
-  document.getElementById('main-desc').textContent = isIOS ? 'iPhone 填好 → 一鍵加入提醒事項' : '電腦填好 → 手機開同網址推送';
-  document.getElementById('hint-text').textContent = isIOS ? '在 iPhone Safari 上開啟，可直接觸發捷徑' : '📱 填好後，用 iPhone Safari 打開同一個網址，再點推送';
-  const today = new Date();
-  document.getElementById('when-date').value = today.toISOString().split('T')[0];
+let queue = [];
+const today = new Date();
+document.getElementById('when-date').value = today.toISOString().split('T')[0];
+document.getElementById('when-time').value = '09:00';
+
+function addToQueue() {
+  const what = document.getElementById('what').value.trim();
+  if (!what) { showToast('請填寫「事」欄位'); return; }
+  queue.push({ id: Date.now(), who: document.getElementById('who').value.trim(), what, date: document.getElementById('when-date').value, time: document.getElementById('when-time').value, where: document.getElementById('where').value.trim(), thing: document.getElementById('thing').value.trim() });
+  renderQueue(); clearForm(); showToast('已加入清單 ✓');
+  document.getElementById('result-area').style.display = 'none';
+}
+
+function removeItem(id) {
+  queue = queue.filter(i => i.id !== id); renderQueue();
+  document.getElementById('result-area').style.display = 'none';
+}
+
+function renderQueue() {
+  const card = document.getElementById('queue-card'), btn = document.getElementById('send-btn'), badge = document.getElementById('count-badge');
+  if (queue.length === 0) { card.innerHTML = '<div class="queue-empty">尚無項目</div>'; btn.disabled = true; badge.style.display = 'none'; return; }
+  btn.disabled = false; badge.textContent = queue.length; badge.style.display = 'inline-block';
+  card.innerHTML = queue.map(item => {
+    const metas = [];
+    if (item.date) metas.push(item.date + (item.time ? ' ' + item.time : ''));
+    if (item.who) metas.push('👤 ' + esc(item.who));
+    if (item.where) metas.push('📍 ' + esc(item.where));
+    if (item.thing) metas.push('📦 ' + esc(item.thing));
+    return `<div class="queue-item"><div class="q-dot"></div><div class="q-body"><div class="q-title">${esc(item.what)}</div>${metas.length ? `<div class="q-meta">${metas.join(' · ')}</div>` : ''}</div><button class="q-del" onclick="removeItem(${item.id})">✕</button></div>`;
+  }).join('');
+}
+
+function generateICS() {
+  const area = document.getElementById('result-area');
+  area.innerHTML = '';
+  queue.forEach((item, idx) => {
+    const dtStart = toICSDate(item.date, item.time);
+    const dtEnd = toICSDate(item.date, item.time, 60);
+    const notes = [];
+    if (item.who) notes.push('人：' + item.who);
+    if (item.where) notes.push('地：' + item.where);
+    if (item.thing) notes.push('物：' + item.thing);
+    const ics = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//Notice App//TW',
+      'BEGIN:VEVENT',
+      'UID:' + Date.now() + idx + '@notice',
+      'DTSTAMP:' + new Date().toISOString().replace(/[-:]/g,'').split('.')[0] + 'Z',
+      'DTSTART:' + dtStart,
+      'DTEND:' + dtEnd,
+      'SUMMARY:' + item.what,
+      'LOCATION:' + (item.where || ''),
+      'DESCRIPTION:' + notes.join('\\n'),
+      'END:VEVENT',
+      'END:VCALENDAR'
+    ].join('\r\n');
+    const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const fname = 'notice_' + (idx+1) + '_' + item.what.replace(/[^\u4e00-\u9fa5a-zA-Z0-9]/g,'_').slice(0,15) + '.ics';
+    const shortTitle = item.what.length > 24 ? item.what.slice(0,24)+'…' : item.what;
+    const sub = [item.date, item.time].filter(Boolean).join(' ');
+    area.innerHTML += `<div class="result-item"><div class="result-info"><div class="result-name">${idx+1}. ${esc(shortTitle)}</div>${sub ? `<div class="result-sub">${sub}</div>` : ''}</div><a class="btn-dl" href="${url}" download="${fname}" onclick="this.classList.add('done');this.textContent='已下載 ✓'">下載 .ics</a></div>`;
+  });
+  area.style.display = 'block';
+  area.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+
+function toICSDate(date, time, addMin) {
+  if (!date) { const n = new Date(); return n.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z'; }
+  const [y,m,d] = date.split('-');
+  const [hh,mm] = (time||'09:00').split(':');
+  const dt = new Date(+y, +m-1, +d, +hh, +mm + (addMin||0));
+  const pad = n => String(n).padStart(2,'0');
+  return `${dt.getFullYear()}${pad(dt.getMonth()+1)}${pad(dt.getDate())}T${pad(dt.getHours())}${pad(dt.getMinutes())}00`;
+}
+
+function clearForm() {
+  ['who','what','where','thing'].forEach(id => document.getElementById(id).value = '');
+  const td = new Date();
+  document.getElementById('when-date').value = td.toISOString().split('T')[0];
   document.getElementById('when-time').value = '09:00';
-  function addToQueue() {
-    const what = document.getElementById('what').value.trim();
-    if (!what) { showToast('請填寫「事」欄位'); return; }
-    queue.push({ id: Date.now(), who: document.getElementById('who').value.trim(), what, date: document.getElementById('when-date').value, time: document.getElementById('when-time').value, where: document.getElementById('where').value.trim(), thing: document.getElementById('thing').value.trim() });
-    renderQueue(); clearForm(); showToast('已加入清單 ✓');
-    document.getElementById('iphone-result').style.display = 'none';
-    document.getElementById('windows-hint').style.display = 'none';
-  }
-  function removeItem(id) { queue = queue.filter(i => i.id !== id); renderQueue(); document.getElementById('iphone-result').style.display = 'none'; document.getElementById('windows-hint').style.display = 'none'; }
-  function renderQueue() {
-    const card = document.getElementById('queue-card'), btn = document.getElementById('send-btn'), badge = document.getElementById('count-badge');
-    if (queue.length === 0) { card.innerHTML = '<div class="queue-empty">尚無項目</div>'; btn.disabled = true; badge.style.display = 'none'; return; }
-    btn.disabled = false; badge.textContent = queue.length; badge.style.display = 'inline-block';
-    card.innerHTML = queue.map(item => { const metas = []; if (item.date) metas.push(item.date + (item.time ? ' ' + item.time : '')); if (item.who) metas.push('👤 ' + esc(item.who)); if (item.where) metas.push('📍 ' + esc(item.where)); if (item.thing) metas.push('📦 ' + esc(item.thing)); return `<div class="queue-item"><div class="q-dot"></div><div class="q-body"><div class="q-title">${esc(item.what)}</div>${metas.length ? `<div class="q-meta">${metas.join(' · ')}</div>` : ''}</div><button class="q-del" onclick="removeItem(${item.id})">✕</button></div>`; }).join('');
-  }
-  function handleSend() {
-    if (queue.length === 0) return;
-    if (isIOS) { showIOSTriggers(); } else { document.getElementById('windows-hint').style.display = 'block'; document.getElementById('windows-hint').scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
-  }
-  function showIOSTriggers() {
-    const list = document.getElementById('trigger-list');
-    list.innerHTML = queue.map((item, idx) => { const note = buildNote(item); const url = 'shortcuts://run-shortcut?name=Notice&input=text&text=' + encodeURIComponent(note); const shortTitle = item.what.length > 28 ? item.what.slice(0, 28) + '…' : item.what; return `<div class="result-item"><div class="result-name">${idx + 1}. ${esc(shortTitle)}</div><a class="btn-trigger" href="${url}" onclick="markDone(this)">加入提醒事項</a></div>`; }).join('');
-    document.getElementById('iphone-result').style.display = 'block';
-    document.getElementById('iphone-result').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-  }
-  function markDone(el) { setTimeout(() => { el.textContent = '已送出 ✓'; el.style.background = '#34C759'; }, 500); }
-  function buildNote(item) { const parts = [item.what]; if (item.who) parts.push('人：' + item.who); if (item.date) parts.push('時：' + item.date + (item.time ? ' ' + item.time : '')); if (item.where) parts.push('地：' + item.where); if (item.thing) parts.push('物：' + item.thing); return parts.join('\n'); }
-  function clearForm() { ['who','what','where','thing'].forEach(id => document.getElementById(id).value = ''); const td = new Date(); document.getElementById('when-date').value = td.toISOString().split('T')[0]; document.getElementById('when-time').value = '09:00'; }
-  function esc(t) { return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
-  function showToast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.style.display = 'block'; setTimeout(() => el.style.display = 'none', 2000); }
+}
+function esc(t) { return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function showToast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.style.display = 'block'; setTimeout(() => el.style.display = 'none', 2000); }
 </script>
 </body>
 </html>
